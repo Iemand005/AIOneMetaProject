@@ -4,6 +4,7 @@
         "Terminate batch job (Y/N)?": "Y\r"
     },
     "cmake.configureSettings": {
-        "AIONE_ENABLE_STABLE_DIFFUSION": true
+        "AIONE_ENABLE_STABLE_DIFFUSION": true,
+        "AIONE_ENABLE_TTS": true
     }
 }
