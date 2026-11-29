@@ -28,3 +28,6 @@
 [submodule "AIOneRS"]
 	path = AIOneRS
 	url = https://github.com/Iemand005/AIOneRS
+[submodule "AIOneBot"]
+	path = AIOneBot
+	url = https://github.com/Iemand005/AIOneBot
