@@ -1,0 +1,21 @@
+{
+	"folders": [
+		{
+			"path": "AIOneSvelte"
+		},
+		{
+			"path": "AIOne"
+		},
+		{
+			"path": "AIOneRS"
+		},
+		{
+			"path": "AIOneWeb"
+		}
+	],
+	"settings": {
+		"terminal.integrated.autoReplies": {
+			"Terminate batch job (Y/N)?": "Y\r"
+		}
+	}
+}
